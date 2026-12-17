@@ -30,6 +30,23 @@ Built around an **ESP32** and **piezoelectric vibration/strain sensors** mounted
 *Full testbed assembly with piezoelectric sensors mounted along the tracks and wired to the ESP32 setup.*
 
 ---
+## Project Structure
+
+```text
+railwaycrackdetection/
+├── assets/                          # Prototype, dashboard, and LED alert visuals
+├── data/                            # Raw / input sensor datasets
+├── logs/                            # Runtime & detection logs
+├── models/                          # Saved trained ML models
+├── .gitignore                       # Ignored files & build artifacts
+├── README.md                        # Project overview and setup guide
+├── dashboard.py                     # Interactive monitoring dashboard
+├── railways_sheet.csv               # Railway dataset sheet
+├── realtime_crack_detector.py       # Real-time vibration/anomaly detection script
+├── requirements.txt                 # Python dependencies
+├── train_model.py                   # Model training pipeline
+└── vibration_analysis_results.csv   # Generated analysis & anomaly outputs
+```
 
 ## Dashboard & Alerts
 
