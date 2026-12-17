@@ -1,6 +1,7 @@
 # Railway Crack Detection System
 
-[![Hardware](https://img.shields.io/badge/Hardware-ESP32-red)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/prototype.jpg)
+[![Hardware](https://img.shields.io/badge/Hardware-ESP32-red)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/esp32.jpg)
+[![Prototype](https://img.shields.io/badge/Prototype-Track_Testbed-purple)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/prototype.jpg)
 [![Sensor](https://img.shields.io/badge/Sensor-Piezo_Vibration-blue)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/peizo%20sensor.jpg)
 [![Alerts](https://img.shields.io/badge/Alerts-Real--Time_Dashboard-green)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/dashboardd.jpg)
 [![License](https://img.shields.io/badge/License-MIT-orange)](LICENSE)
