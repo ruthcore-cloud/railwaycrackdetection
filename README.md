@@ -75,6 +75,6 @@ python train_model.py
 python realtime_crack_detector.py
 streamlit run dashboard.py
 ```
-License
+## License
 This project is licensed under the MIT License.
 
