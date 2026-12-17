@@ -1,0 +1,12 @@
+# Dashboard & UI
+streamlit
+plotly
+
+# Data Processing & ML
+pandas
+numpy
+scikit-learn
+joblib
+
+# Serial / Hardware Telemetry (optional if reading ESP32 over USB/Serial)
+pyserial
