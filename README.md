@@ -1,9 +1,9 @@
 # Railway Crack Detection System
 
-![Hardware](https://img.shields.io/badge/Hardware-ESP32-red)
-![Sensor](https://img.shields.io/badge/Sensor-Piezo_Vibration-blue)
-![Alerts](https://img.shields.io/badge/Alerts-Real--Time_Dashboard-green)
-![License](https://img.shields.io/badge/License-MIT-orange)
+[![Hardware](https://img.shields.io/badge/Hardware-ESP32-red)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/prototype.jpg)
+[![Sensor](https://img.shields.io/badge/Sensor-Piezo_Vibration-blue)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/peizo%20sensor.jpg)
+[![Alerts](https://img.shields.io/badge/Alerts-Real--Time_Dashboard-green)](https://github.com/ruthcore-cloud/railwaycrackdetection/blob/master/assets/dashboardd.jpg)
+[![License](https://img.shields.io/badge/License-MIT-orange)](LICENSE)
 
 An IoT-based railway track monitoring prototype powered by an **ESP32** and **piezoelectric vibration sensors**. It detects abnormal track vibrations and potential structural cracks in real time, triggering **Green (Normal)** or **Red (Crack/Anomaly)** alerts on both hardware LEDs and a live monitoring dashboard.
 
