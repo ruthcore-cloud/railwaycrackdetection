@@ -53,6 +53,10 @@ Instead of waiting for manual track patrols, the dashboard surfaces live strain 
 ```bash
 git clone https://github.com/ruthcore-cloud/railwaycrackdetection.git
 cd railwaycrackdetection
+pip install -r requirements.txt
+python train_model.py
+python realtime_crack_detector.py
+streamlit run dashboard.py
 ```
 License
 This project is licensed under the MIT License.
