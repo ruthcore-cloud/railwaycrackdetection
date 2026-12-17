@@ -1,11 +1,11 @@
 # Railway Crack Detection System
 
-[![Hardware](https://img.shields.io/badge/Hardware-ESP32-red)](#hardware--prototype)
-[![Sensor](https://img.shields.io/badge/Sensor-Piezo_Vibration-blue)](#hardware--prototype)
-[![Alerts](https://img.shields.io/badge/Alerts-Real--Time_Dashboard-green)](#dashboard--alerts)
-[![License](https://img.shields.io/badge/License-MIT-orange)](LICENSE)
+![Hardware](https://img.shields.io/badge/Hardware-ESP32-red)
+![Sensor](https://img.shields.io/badge/Sensor-Piezo_Vibration-blue)
+![Alerts](https://img.shields.io/badge/Alerts-Real--Time_Dashboard-green)
+![License](https://img.shields.io/badge/License-MIT-orange)
 
-An IoT-based railway track monitoring prototype powered by an **ESP32** and **piezoelectric vibration sensors** that detects abnormal track vibrations and potential cracks in real time, pushing instant **Green (Normal) / Red (Crack/Anomaly)** alerts to both hardware LEDs and a live monitoring dashboard.
+An IoT-based railway track monitoring prototype powered by an **ESP32** and **piezoelectric vibration sensors**. It detects abnormal track vibrations and potential structural cracks in real time, triggering **Green (Normal)** or **Red (Crack/Anomaly)** alerts on both hardware LEDs and a live monitoring dashboard.
 
 ---
 
@@ -13,31 +13,47 @@ An IoT-based railway track monitoring prototype powered by an **ESP32** and **pi
 
 ```mermaid
 flowchart LR
-    A[<b>Piezoelectric Sensors</b><br/>Track Vibration & Strain] -->|Analog Signal| B[<b>ESP32</b><br/>Signal Processing & Thresholding]
-    B -->|Telemetry / Wi-Fi| C[<b>Live ML Dashboard</b><br/>Monitoring & Anomaly Logs]
-    B --> D[<b>Hardware LEDs</b><br/>Green: Normal • Red: Alert]
+    A["Piezoelectric Sensors<br/>Track Vibration & Strain"] -->|Analog Signal| B["ESP32<br/>Signal Processing & Thresholding"]
+    B -->|Telemetry / Wi-Fi| C["Live ML Dashboard<br/>Monitoring & Anomaly Logs"]
+    B --> D["Hardware LEDs<br/>Green: Normal • Red: Alert"]
 ```
-Hardware & Prototype
-Hardware: ESP32 microcontroller + piezoelectric vibration sensors + status LEDs (Green = Normal, Red = Crack/Anomaly Alert).
+## Hardware & Prototype
 
-Assembled prototype with piezoelectric sensors mounted along the test tracks connected to the ESP32 breadboard setup.
+Built around an **ESP32** and **piezoelectric vibration/strain sensors** mounted directly along a rail testbed to pick up mechanical stress changes as they happen:
 
-Dashboard & Alerts
-Real-time monitoring dashboard displaying sample count, detected anomalies, strain trends, anomaly detection plots, feature correlations, and anomaly score distribution.
+- **Controller:** ESP32 with built-in Wi-Fi for live telemetry
+- **Sensing Layer:** Piezoelectric vibration & strain sensors along the track assembly
+- **On-Board Indicators:** Dual status LEDs (**Green** = Normal, **Red** = Crack/Anomaly Alert)
 
-Hardware Alert States
-State	Visual	Meaning
-Normal		Baseline vibration levels — track normal
-Crack / Anomaly		Abnormal vibration spike — anomaly detected
-Quick Start
-Bash
-git clone [https://github.com/ruthcore-cloud/railwaycrackdetection.git](https://github.com/ruthcore-cloud/railwaycrackdetection.git)
+![Railway Crack Detection Prototype](assets/prototype.jpg)
+
+*Full testbed assembly with piezoelectric sensors mounted along the tracks and wired to the ESP32 setup.*
+
+---
+
+## Dashboard & Alerts
+
+Instead of waiting for manual track patrols, the dashboard surfaces live strain behavior and anomaly signals at a glance—tracking total samples, flagged anomalies, strain over time, anomaly detection plots, feature correlations, and anomaly score distributions.
+
+![Vibration & Strain ML Analysis Dashboard](assets/dashboardd.jpg)
+
+*Live monitoring view highlighting strain trends, anomaly flags, feature correlations, and score distributions.*
+
+### Hardware Alert States
+
+| State | Visual | What It Means |
+| :--- | :---: | :--- |
+| **Normal** | ![Green Alert](assets/alert%20green.jpg) | Baseline vibration levels — track operating normally |
+| **Crack / Anomaly** | ![Red Alert](assets/alert%20red.jpg) | Sharp vibration/strain spike — potential crack or anomaly flagged |
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/ruthcore-cloud/railwaycrackdetection.git
 cd railwaycrackdetection
-Connect the piezoelectric sensors and status LEDs to the ESP32.
-
-Flash the firmware onto the ESP32 using the Arduino IDE.
-
-Power on the prototype to monitor Green / Red alerts and view telemetry on the dashboard.
-
+```
 License
 This project is licensed under the MIT License.
+
